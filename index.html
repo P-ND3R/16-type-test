@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free 16-type personality test</title>
+<meta name="claude:search" content="A full-length, animated 16-type personality test (INTJ, ENFP and so on) with 88 original questions. You answer one at a time and get percentages with a likely range, 24 detail scores, runner-up types and a full profile. A library covers all sixteen types, the traits, the eight functions, the history and the accuracy, plus a tool to compare two types. Bright cut-paper faces, with different art and colors for each type. Also called a personality quiz or four-letter type test.">
+<meta property="og:title" content="Free 16-type personality test">
+<meta property="og:description" content="88 questions, about ten minutes. Full results with percentages and a margin of error, free, with no sign-up.">
+<meta property="og:type" content="website">
+<meta name="description" content="A free, full-length 16-type personality test with percentages, detail scores and full profiles. No sign-up, no paywall.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%23ff4a1c%27/%3E%3Ccircle cx=%2736%27 cy=%2744%27 r=%278%27 fill=%27%232a0618%27/%3E%3Ccircle cx=%2764%27 cy=%2744%27 r=%278%27 fill=%27%232a0618%27/%3E%3Cpath d=%27M30 62H70Q68 80 50 80Q32 80 30 62Z%27 fill=%27%232a0618%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gabarito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main"><a href="#test">Test</a><a href="#types">16 types</a><a href="#traits">Traits</a><a href="#functions">Functions</a><a href="#history">History</a><a href="#accuracy">Accuracy</a></nav>
+<main id="quiz">
+  <section class="left">
+    <h1>The free 16-type personality test</h1>
+    <p>88 questions, about ten minutes. The full result is free, with no sign-up. Each face wakes up as you go.</p>
+    <div id="crowd" role="img" aria-label="Sixteen cut-paper faces, one for each type"></div>
+  </section>
+  <section class="ask">
+    <div><div id="count">Question 1 of 88</div><div id="bar"><i></i></div></div>
+    <div id="card"><h2 id="text" aria-live="polite">Loading the questions</h2></div>
+    <div id="scale" role="group" aria-label="How much do you agree?"></div>
+    <div id="half" hidden>
+      <p>You've done a balanced half of the test, so there's enough here for a rough result. The second half narrows the margin of error and fills in the detail scores.</p>
+      <div class="row"><button class="go" id="more">Keep going</button><button id="quick">Show my rough result</button></div>
+    </div>
+    <div class="row" id="nav"><button id="back">Back</button><button id="next">Next</button><button id="see" hidden>See my result</button></div>
+    <p class="hint" id="hint">Answer for how you usually are, not how you'd like to be. Keys 1 to 5 work too. Your answers are saved only in this browser.</p>
+  </section>
+</main>
+<section class="band" id="extra"><h2>Read up on it</h2><div class="near" id="more-reading"></div></section>
+<main id="page" hidden></main>
+<footer>Free, independent and not connected to any commercial test. For thinking and conversation, not for diagnosis or hiring.</footer>
+<script src="questions.js"></script>
+<script src="types.js"></script>
+<script src="art.js"></script>
+<script src="library.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
